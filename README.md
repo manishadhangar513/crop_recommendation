@@ -26,12 +26,9 @@ Dashboard for accessing application features.
 ## Screenshots
 
 ### Home Page
-The main dashboard of AgroAI, providing access to the application's features.
-
-![AgroAI Home Page](home.png)
+![AgroAI Home Page](Home.png)
 
 ### Crop Recommendation Page
-Users enter soil and environmental parameters to receive a crop recommendation.
+![AgroAI Crop Recommendation Page](Main.png)
 
-![Crop Recommendation Page](crop-recommendation.png)
 
